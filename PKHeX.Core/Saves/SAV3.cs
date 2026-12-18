@@ -344,7 +344,11 @@ public abstract class SAV3 : SaveFile, ILangDeviantSave, IEventFlag37, IBoxDetai
         // Box format doesn't store this value, but set it anyway for clarity.
         if (!IsMail(p3.HeldItem))
         {
+#if FMOD
+            sbyte expect = (sbyte)-1;
+#else
             sbyte expect = isParty ? (sbyte)-1 : (sbyte)0;
+#endif
             if (p3.HeldMailID != expect)
             {
                 p3.HeldMailID = expect;

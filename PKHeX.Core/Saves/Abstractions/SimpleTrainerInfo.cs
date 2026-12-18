@@ -9,8 +9,13 @@ namespace PKHeX.Core;
 public sealed record SimpleTrainerInfo : ITrainerInfo, IRegionOriginReadOnly, ITrainerID
 {
     public string OT { get; init; } = TrainerName.ProgramINT;
+#if FMOD
+    public ushort TID16 { get; init; } = 134;
+    public ushort SID16 { get; init; } = 36322;
+#else
     public ushort TID16 { get; init; } = 12345;
     public ushort SID16 { get; init; } = 54321;
+#endif
     public byte Gender { get; init; }
     public int Language { get; init; } = (int)LanguageID.English;
     public uint ID32 { get => (uint)(TID16 | (SID16 << 16)); init => (TID16, SID16) = ((ushort)value, (ushort)(value >> 16)); }
@@ -64,8 +69,13 @@ public sealed record SimpleTrainerInfo : ITrainerInfo, IRegionOriginReadOnly, IT
 public sealed record MutableTrainerInfo : ITrainerInfo, IRegionOrigin, ITrainerID
 {
     public string OT { get; set; } = TrainerName.ProgramINT;
+#if FMOD
+    public ushort TID16 { get; set; } = 134;
+    public ushort SID16 { get; set; } = 36322;
+#else
     public ushort TID16 { get; set; } = 12345;
     public ushort SID16 { get; set; } = 54321;
+#endif
     public byte Gender { get; set; }
     public int Language { get; set; } = (int)LanguageID.English;
     public uint ID32 { get => (uint)(TID16 | (SID16 << 16)); set => (TID16, SID16) = ((ushort)value, (ushort)(value >> 16)); }

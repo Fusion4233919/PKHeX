@@ -83,7 +83,11 @@ public static class BlankSaveFile
             sav.Language = (int)language;
 
         // Secondary Properties may not be used but can be filled in as template.
+#if FMOD
+        (uint tid, uint sid) = sav.Generation >= 7 ? (123456u, 1234u) : (45889u, 41423u);
+#else
         (uint tid, uint sid) = sav.Generation >= 7 ? (123456u, 1234u) : (12345u, 54321u);
+#endif
         sav.SetDisplayID(tid, sid);
         sav.Language = (int)language;
 
