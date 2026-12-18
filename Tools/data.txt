@@ -1,0 +1,323 @@
+Size        : 100 bytes (100 = party 格式)
+Input       : decrypted
+Checksum    : 0xE732, valid=True, sanity=0x0000
+PID % 24    : 23 (子块原顺序编号, PK3 构造时已还原)
+
+=== 基本信息 ===
+Species      : 19 Rattata (internal=19, hasSpeciesFlag=True)
+Form         : 0 (Gen3 仅 Unown 有形态, 由 PID 决定)
+PID          : 0xAF84589F
+TID16/SID16  : 5789 / 3093 (ID32=0x0C15169D)
+Shiny        : False (TSV=849, PSV=7907)
+Nature       : Naive (Naive)
+Gender       : 0 (M)
+Ability      : 62 Guts (abilityBit=True, AbilityNumber=2)
+Nickname     : "RATTATA" (IsNicknamed=False)
+OT           : "SEDA" (OTGender=1, Friendship=70)
+Language     : 2 ENG (English)
+Version      : LG (LeafGreen)
+HeldItem     : 0 (None)
+EXP / Level  : 27 / 3
+Egg          : IsEgg=False (IV32 bit30), FlagIsEgg=False (0x13 bit2), BadEgg=False
+Fateful      : False
+Pokerus      : strain=0, days=0, raw=0x00
+MetLocation  : 101 (Route 1)
+MetLevel     : 3
+Ball         : 4 (Poké Ball)
+Markings     : raw=0x0 (circle=False, triangle=False, square=False, heart=False)
+
+=== 个体值 / 努力值 ===
+IV           : HP=7 ATK=24 DEF=24 SPE=31 SPA=0 SPD=12 (IV32=0x980FE307)
+EV           : HP=0 ATK=0 DEF=0 SPE=0 SPA=0 SPD=0
+HiddenPower  : type=Poison, power=35
+
+=== 招式 ===
+Move1        : 33 Tackle (PP=35, PPUps=0)
+Move2        : 39 Tail Whip (PP=30, PPUps=0)
+Move3        : 0 (None) (PP=0, PPUps=0)
+Move4        : 0 (None) (PP=0, PPUps=0)
+
+=== 华丽大赛 / 缎带 ===
+Contest      : Cool=0 Beauty=0 Cute=0 Smart=0 Tough=0 Sheen=0
+RibbonCount  : 0
+RibbonG3     : Cool=0 Beauty=0 Cute=0 Smart=0 Tough=0
+Ribbons      : ChampionG3=False Winning=False Victory=False Artist=False Effort=False
+               ChampionBattle=False ChampionRegional=False ChampionNational=False
+               Country=False National=False Earth=False World=False
+
+=== 队伍附加数据 (0x50..0x63) ===
+Status       : 0x00000000
+PartyLevel   : 3 (MailID=-1)
+PartyStats   : HP=15/15 ATK=9 DEF=7 SPE=11 SPA=6 SPD=6
+CalcStats    : H=15 A=9 B=7 S=11 C=6 D=6 (按当前 IV/EV/等级计算)
+
+=== 解密后的数据 (0x00..0x4F, 共 80 字节) ===
+0000: 9F 58 84 AF 9D 16 15 0C CC BB CE CE BB CE BB FF 
+0010: 00 00 02 02 CD BF BE BB FF FF FF 00 32 E7 00 00 
+0020: 13 00 00 00 1B 00 00 00 00 46 00 00 21 00 27 00 
+0030: 00 00 00 00 23 1E 00 00 00 00 00 00 00 00 00 00 
+0040: 00 00 00 00 00 65 83 A2 07 E3 0F 98 00 00 00 00 
+=== 队伍区 (0x50..0x63, 共 20 字节) ===
+0000: 00 00 00 00 03 FF 0F 00 0F 00 09 00 07 00 0B 00 
+0010: 06 00 06 00 
+
+
+
+
+
+Size        : 100 bytes (100 = party 格式)
+Input       : decrypted
+Checksum    : 0x566A, valid=True, sanity=0x0000
+PID % 24    : 1 (子块原顺序编号, PK3 构造时已还原)
+
+=== 基本信息 ===
+Species      : 382 Kyogre (internal=404, hasSpeciesFlag=True)
+Form         : 0 (Gen3 仅 Unown 有形态, 由 PID 决定)
+PID          : 0x685011A9
+TID16/SID16  : 134 / 45889 (ID32=0xB3410086)
+Shiny        : False (TSV=5752, PSV=3903)
+Nature       : Modest (Modest)
+Gender       : 2 (-)
+Ability      : 2 Drizzle (abilityBit=False, AbilityNumber=1)
+Nickname     : "KYOGRE" (IsNicknamed=False)
+OT           : "Fusion" (OTGender=1, Friendship=0)
+Language     : 2 ENG (English)
+Version      : S (Sapphire)
+HeldItem     : 0 (None)
+EXP / Level  : 527349 / 75
+Egg          : IsEgg=False (IV32 bit30), FlagIsEgg=False (0x13 bit2), BadEgg=False
+Fateful      : False
+Pokerus      : strain=0, days=0, raw=0x00
+MetLocation  : 72 (Cave of Origin)
+MetLevel     : 45
+Ball         : 4 (Poké Ball)
+Markings     : raw=0x0 (circle=False, triangle=False, square=False, heart=False)
+
+=== 个体值 / 努力值 ===
+IV           : HP=31 ATK=31 DEF=31 SPE=31 SPA=31 SPD=31 (IV32=0x3FFFFFFF)
+EV           : HP=6 ATK=0 DEF=0 SPE=252 SPA=252 SPD=0
+HiddenPower  : type=Dark, power=70
+
+=== 招式 ===
+Move1        : 87 Thunder (PP=16, PPUps=3)
+Move2        : 57 Surf (PP=24, PPUps=3)
+Move3        : 58 Ice Beam (PP=16, PPUps=3)
+Move4        : 323 Water Spout (PP=8, PPUps=3)
+
+=== 华丽大赛 / 缎带 ===
+Contest      : Cool=0 Beauty=0 Cute=0 Smart=0 Tough=0 Sheen=0
+RibbonCount  : 0
+RibbonG3     : Cool=0 Beauty=0 Cute=0 Smart=0 Tough=0
+Ribbons      : ChampionG3=False Winning=False Victory=False Artist=False Effort=False
+               ChampionBattle=False ChampionRegional=False ChampionNational=False
+               Country=False National=False Earth=False World=False
+
+=== 队伍附加数据 (0x50..0x63) ===
+Status       : 0x00000000
+PartyLevel   : 75 (MailID=0)
+PartyStats   : HP=259/259 ATK=160 DEF=163 SPE=210 SPA=330 SPD=238
+CalcStats    : H=259 A=160 B=163 S=210 C=330 D=238 (按当前 IV/EV/等级计算)
+
+=== 解密后的数据 (0x00..0x4F, 共 80 字节) ===
+0000: A9 11 50 68 86 00 41 B3 C5 D3 C9 C1 CC BF FF 00 
+0010: 00 00 02 02 C0 E9 E7 DD E3 E2 FF 00 6A 56 00 00 
+0020: 94 01 00 00 F5 0B 08 00 FF 00 00 00 57 00 39 00 
+0030: 3A 00 43 01 10 18 10 08 06 00 00 FC FC 00 00 00 
+0040: 00 00 00 00 00 48 AD A0 FF FF FF 3F 00 00 00 00 
+=== 队伍区 (0x50..0x63, 共 20 字节) ===
+0000: 00 00 00 00 4B 00 03 01 03 01 A0 00 A3 00 D2 00 
+0010: 4A 01 EE 00 
+
+
+
+
+Size        : 100 bytes (100 = party 格式)
+Input       : decrypted
+Checksum    : 0x2F09, valid=True, sanity=0x0000
+PID % 24    : 4 (子块原顺序编号, PK3 构造时已还原)
+
+=== 基本信息 ===
+Species      : 69 Bellsprout (internal=69, hasSpeciesFlag=True)
+Form         : 0 (Gen3 仅 Unown 有形态, 由 PID 决定)
+PID          : 0x70F4A8D4
+TID16/SID16  : 134 / 36322 (ID32=0x8DE20086)
+Shiny        : False (TSV=4524, PSV=6916)
+Nature       : Gentle (Gentle)
+Gender       : 0 (M)
+Ability      : 34 Chlorophyll (abilityBit=False, AbilityNumber=1)
+Nickname     : "BELLSPROUT" (IsNicknamed=False)
+OT           : "Fusion" (OTGender=1, Friendship=71)
+Language     : 2 ENG (English)
+Version      : LG (LeafGreen)
+HeldItem     : 0 (None)
+EXP / Level  : 2535 / 16
+Egg          : IsEgg=False (IV32 bit30), FlagIsEgg=False (0x13 bit2), BadEgg=False
+Fateful      : False
+Pokerus      : strain=0, days=0, raw=0x00
+MetLocation  : 106 (Route 6)
+MetLevel     : 16
+Ball         : 3 (Great Ball)
+Markings     : raw=0x0 (circle=False, triangle=False, square=False, heart=False)
+
+=== 个体值 / 努力值 ===
+IV           : HP=21 ATK=10 DEF=2 SPE=17 SPA=0 SPD=12 (IV32=0x18088955)
+EV           : HP=0 ATK=0 DEF=0 SPE=0 SPA=0 SPD=0
+HiddenPower  : type=Poison, power=33
+
+=== 招式 ===
+Move1        : 22 Vine Whip (PP=10, PPUps=0)
+Move2        : 74 Growth (PP=40, PPUps=0)
+Move3        : 35 Wrap (PP=20, PPUps=0)
+Move4        : 79 Sleep Powder (PP=15, PPUps=0)
+
+=== 华丽大赛 / 缎带 ===
+Contest      : Cool=0 Beauty=0 Cute=0 Smart=0 Tough=0 Sheen=0
+RibbonCount  : 0
+RibbonG3     : Cool=0 Beauty=0 Cute=0 Smart=0 Tough=0
+Ribbons      : ChampionG3=False Winning=False Victory=False Artist=False Effort=False
+               ChampionBattle=False ChampionRegional=False ChampionNational=False
+               Country=False National=False Earth=False World=False
+
+=== 队伍附加数据 (0x50..0x63) ===
+Status       : 0x00000000
+PartyLevel   : 16 (MailID=-1)
+PartyStats   : HP=45/45 ATK=30 DEF=14 SPE=20 SPA=27 SPD=17
+CalcStats    : H=45 A=30 B=14 S=20 C=27 D=17 (按当前 IV/EV/等级计算)
+
+=== 解密后的数据 (0x00..0x4F, 共 80 字节) ===
+0000: D4 A8 F4 70 86 00 E2 8D BC BF C6 C6 CD CA CC C9 
+0010: CF CE 02 02 C0 E9 E7 DD E3 E2 FF 00 09 2F 00 00 
+0020: 45 00 00 00 E7 09 00 00 00 47 00 00 16 00 4A 00 
+0030: 23 00 4F 00 0A 28 14 0F 00 00 00 00 00 00 00 00 
+0040: 00 00 00 00 00 6A 90 9A 55 89 08 18 00 00 00 00 
+=== 队伍区 (0x50..0x63, 共 20 字节) ===
+0000: 00 00 00 00 10 FF 2D 00 2D 00 1E 00 0E 00 14 00 
+0010: 1B 00 11 00
+
+
+Size        : 100 bytes (100 = party 格式)
+Input       : decrypted
+Checksum    : 0x40E6, valid=True, sanity=0x0000
+PID % 24    : 16 (子块原顺序编号, PK3 构造时已还原)
+
+=== 基本信息 ===
+Species      : 1 Bulbasaur (internal=1, hasSpeciesFlag=True)
+Form         : 0 (Gen3 仅 Unown 有形态, 由 PID 决定)
+PID          : 0xA101D150
+TID16/SID16  : 41234 / 23117 (ID32=0x5A4DA112)
+Shiny        : False (TSV=8043, PSV=3594)
+Nature       : Gentle (Gentle)
+Gender       : 0 (M)
+Ability      : 65 Overgrow (abilityBit=False, AbilityNumber=1)
+Nickname     : "BULBASAUR" (IsNicknamed=False)
+OT           : "PSC" (OTGender=0, Friendship=73)
+Language     : 2 ENG (English)
+Version      : FR (FireRed)
+HeldItem     : 0 (None)
+EXP / Level  : 135 / 5
+Egg          : IsEgg=False (IV32 bit30), FlagIsEgg=False (0x13 bit2), BadEgg=False
+Fateful      : False
+Pokerus      : strain=0, days=0, raw=0x00
+MetLocation  : 88 (Pallet Town)
+MetLevel     : 5
+Ball         : 4 (Poké Ball)
+Markings     : raw=0x0 (circle=False, triangle=False, square=False, heart=False)
+
+=== 个体值 / 努力值 ===
+IV           : HP=9 ATK=19 DEF=10 SPE=30 SPA=7 SPD=21 (IV32=0x2A7F2A69)
+EV           : HP=0 ATK=0 DEF=0 SPE=0 SPA=0 SPD=0
+HiddenPower  : type=Psychic, power=49
+
+=== 招式 ===
+Move1        : 33 Tackle (PP=35, PPUps=0)
+Move2        : 45 Growl (PP=40, PPUps=0)
+Move3        : 0 (None) (PP=0, PPUps=0)
+Move4        : 0 (None) (PP=0, PPUps=0)
+
+=== 华丽大赛 / 缎带 ===
+Contest      : Cool=0 Beauty=0 Cute=0 Smart=0 Tough=0 Sheen=0
+RibbonCount  : 0
+RibbonG3     : Cool=0 Beauty=0 Cute=0 Smart=0 Tough=0
+Ribbons      : ChampionG3=False Winning=False Victory=False Artist=False Effort=False
+               ChampionBattle=False ChampionRegional=False ChampionNational=False
+               Country=False National=False Earth=False World=False
+
+=== 队伍附加数据 (0x50..0x63) ===
+Status       : 0x00000000
+PartyLevel   : 5 (MailID=-1)
+PartyStats   : HP=19/19 ATK=10 DEF=9 SPE=11 SPA=11 SPD=13
+CalcStats    : H=19 A=10 B=9 S=11 C=11 D=13 (按当前 IV/EV/等级计算)
+
+=== 解密后的数据 (0x00..0x4F, 共 80 字节) ===
+0000: 50 D1 01 A1 12 A1 4D 5A BC CF C6 BC BB CD BB CF 
+0010: CC FF 02 02 CA CD BD FF FF FF FF 00 E6 40 00 00 
+0020: 01 00 00 00 87 00 00 00 00 49 00 00 21 00 2D 00 
+0030: 00 00 00 00 23 28 00 00 00 00 00 00 00 00 00 00 
+0040: 00 00 00 00 00 58 05 22 69 2A 7F 2A 00 00 00 00 
+=== 队伍区 (0x50..0x63, 共 20 字节) ===
+0000: 00 00 00 00 05 FF 13 00 13 00 0A 00 09 00 0B 00 
+0010: 0B 00 0D 00 
+
+
+Size        : 100 bytes (100 = party 格式)
+Input       : decrypted
+Checksum    : 0xA262, valid=True, sanity=0x0000
+PID % 24    : 21 (子块原顺序编号, PK3 构造时已还原)
+
+=== 基本信息 ===
+Species      : 133 Eevee (internal=133, hasSpeciesFlag=True)
+Form         : 0 (Gen3 仅 Unown 有形态, 由 PID 决定)
+PID          : 0xF19FE315
+TID16/SID16  : 45889 / 41423 (ID32=0xA1CFB341)
+Shiny        : True (TSV=593, PSV=593)
+Nature       : Jolly (Jolly)
+Gender       : 1 (F)
+Ability      : 50 Run Away (abilityBit=False, AbilityNumber=1)
+Nickname     : "EEVEE" (IsNicknamed=False)
+OT           : "Flaze" (OTGender=1, Friendship=70)
+Language     : 2 ENG (English)
+Version      : FR (FireRed)
+HeldItem     : 0 (None)
+EXP / Level  : 15625 / 25
+Egg          : IsEgg=False (IV32 bit30), FlagIsEgg=False (0x13 bit2), BadEgg=False
+Fateful      : False
+Pokerus      : strain=0, days=0, raw=0x00
+MetLocation  : 94 (Celadon City)
+MetLevel     : 25
+Ball         : 4 (Poké Ball)
+Markings     : raw=0x0 (circle=False, triangle=False, square=False, heart=False)
+
+=== 个体值 / 努力值 ===
+IV           : HP=21 ATK=23 DEF=16 SPE=3 SPA=13 SPD=22 (IV32=0x2CD1C2F5)
+EV           : HP=0 ATK=0 DEF=0 SPE=0 SPA=0 SPD=0
+HiddenPower  : type=Ghost, power=56
+
+=== 招式 ===
+Move1        : 270 Helping Hand (PP=20, PPUps=0)
+Move2        : 28 Sand Attack (PP=15, PPUps=0)
+Move3        : 45 Growl (PP=40, PPUps=0)
+Move4        : 98 Quick Attack (PP=30, PPUps=0)
+
+=== 华丽大赛 / 缎带 ===
+Contest      : Cool=0 Beauty=0 Cute=0 Smart=0 Tough=0 Sheen=0
+RibbonCount  : 0
+RibbonG3     : Cool=0 Beauty=0 Cute=0 Smart=0 Tough=0
+Ribbons      : ChampionG3=False Winning=False Victory=False Artist=False Effort=False
+               ChampionBattle=False ChampionRegional=False ChampionNational=False
+               Country=False National=False Earth=False World=False
+
+=== 队伍附加数据 (0x50..0x63) ===
+Status       : 0x00000000
+PartyLevel   : 25 (MailID=0)
+PartyStats   : HP=67/67 ATK=38 DEF=34 SPE=36 SPA=27 SPD=43
+CalcStats    : H=67 A=38 B=34 S=36 C=27 D=43 (按当前 IV/EV/等级计算)
+
+=== 解密后的数据 (0x00..0x4F, 共 80 字节) ===
+0000: 15 E3 9F F1 41 B3 CF A1 BF BF D0 BF BF FF 00 00 
+0010: 00 00 02 02 C0 E0 D5 EE D9 FF FF 00 62 A2 00 00 
+0020: 85 00 00 00 09 3D 00 00 00 46 00 00 0E 01 1C 00 
+0030: 2D 00 62 00 14 0F 28 1E 00 00 00 00 00 00 00 00 
+0040: 00 00 00 00 00 5E 19 A2 F5 C2 D1 2C 00 00 00 00 
+=== 队伍区 (0x50..0x63, 共 20 字节) ===
+0000: 00 00 00 00 19 00 43 00 43 00 26 00 22 00 24 00 
+0010: 1B 00 2B 00 
